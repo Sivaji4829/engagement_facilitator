@@ -1,0 +1,130 @@
+/* Custom scrollbar for a better look in dark mode */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #1f2937; /* gray-800 */
+}
+::-webkit-scrollbar-thumb {
+    background: #374151; /* gray-700 */
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #4b5563; /* gray-600 */
+}
+
+/* Styles for filter chips */
+.filter-chip {
+    padding: 0.5rem 1rem; /* Touch-friendly padding */
+    border-radius: 9999px;
+    background-color: #374151; /* gray-700 */
+    color: #d1d5db; /* gray-300 */
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    border: 1px solid transparent;
+}
+
+.filter-chip:hover {
+    background-color: #4b5563; /* gray-600 */
+}
+
+.filter-chip.active {
+    background-color: #06b6d4; /* cyan-500 */
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.4);
+}
+
+/* Animation for live feed updates */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+/* Styles for table headers */
+.th-cell {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #9ca3af; /* gray-400 */
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Styles for download and utility buttons */
+.download-btn {
+    padding: 0.5rem 1rem;
+    background-color: #374151; /* gray-700 */
+    color: #d1d5db; /* gray-300 */
+    border: 1px solid #4b5563; /* gray-600 */
+    border-radius: 0.375rem;
+    font-weight: 500;
+    transition: background-color 0.2s;
+    width: 100%;
+    text-align: center;
+}
+.download-btn:hover {
+    background-color: #4b5563; /* gray-600 */
+}
+
+/* Styles for gamification badges */
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    white-space: nowrap;
+}
+
+/* Flash animation for updates */
+.update-flash {
+    animation: flash 1.5s ease-out;
+}
+@keyframes flash {
+    0% { background-color: transparent; }
+    25% { background-color: rgba(6, 182, 212, 0.3); } /* cyan-500 with alpha */
+    100% { background-color: transparent; }
+}
+
+/* Style for drag-over effect on upload area */
+.upload-area-active {
+    border-color: #06b6d4; /* cyan-500 */
+    background-color: rgba(6, 182, 212, 0.1);
+}
+/* ===== Add these new styles to the top of your existing file ===== */
+.nav-link {
+    @apply text-gray-300 hover:bg-cyan-700 hover:text-white 
+           rounded-lg px-3 py-2 text-sm font-medium 
+           transition-colors duration-300 ease-in-out 
+           focus:outline-none focus:ring-2 focus:ring-cyan-500 
+           focus:ring-offset-2;
+}
+
+.nav-link-active {
+    @apply bg-cyan-600 text-white rounded-lg px-3 py-2 text-sm font-semibold 
+           shadow-md transition-transform duration-200 ease-in-out 
+           transform hover:scale-105;
+}
+
+/* Optional: Better spacing and responsiveness for small screens */
+@media (max-width: 640px) {
+  .nav-link, .nav-link-active {
+    @apply block w-full text-center mb-2;
+  }
+}
+
+

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum Analysis - Educator AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./static/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-900 text-gray-200 font-sans antialiased">
+    <div class="container mx-auto p-4 md:p-8">
+        <nav class="bg-gray-800/50 border border-gray-700 rounded-lg p-4 mb-8 flex items-center justify-between shadow-lg">
+            <div class="flex items-center space-x-4">
+                <h1 class="text-2xl font-bold text-cyan-400">Educator AI</h1>
+                <div class="hidden md:flex items-center space-x-2">
+                    <a href="index.html" class="nav-link">Dashboard</a>
+                    <a href="forum-analysis.html" class="nav-link-active">Forum Analysis</a>
+                    <a href="student-insights.html" class="nav-link">Student Insights</a>
+                </div>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" aria-label="Open menu" class="text-gray-300 hover:text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="md:hidden bg-gray-800/50 border border-gray-700 rounded-lg p-4 mb-8 hidden">
+            <div class="space-y-2">
+                <a href="index.html" class="nav-link block">Dashboard</a>
+                <a href="forum-analysis.html" class="nav-link-active block">Forum Analysis</a>
+                <a href="student-insights.html" class="nav-link block">Student Insights</a>
+            </div>
+        </div>
+
+        <header class="mb-6">
+            <h2 class="text-3xl font-bold text-white">Forum Analysis</h2>
+            <p class="text-gray-400">AI-driven insights into discussion topics and trends.</p>
+        </header>
+
+        <div id="analysis-content">
+            <div class="mb-8">
+                <h3 class="text-xl font-semibold text-white mb-4">Discovered Topics</h3>
+                <div id="topic-cards-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-gray-800/70 p-6 rounded-lg border border-gray-700">
+                    <h3 class="text-xl font-semibold text-white mb-4">Overall Topic Distribution</h3>
+                    <div class="h-80 flex justify-center items-center">
+                        <canvas id="topic-distribution-chart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-gray-800/70 p-6 rounded-lg border border-gray-700">
+                    <h3 class="text-xl font-semibold text-white mb-4">Topic Trends Over Time</h3>
+                    <div class="h-80">
+                        <canvas id="topic-trends-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="loading-message" class="text-center py-20 text-gray-400">
+            <p>🔬 Performing analysis on forum data...</p>
+        </div>
+        
+    </div>
+
+    <script src="./static/nav.js"></script>
+    <script src="./static/analysis.js"></script>
+</body>
+</html>

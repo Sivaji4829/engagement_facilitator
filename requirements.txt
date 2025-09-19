@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+reportlab
+pandas
+PyMuPDF
+scikit-learn
+nltk

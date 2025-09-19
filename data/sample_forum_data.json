@@ -1,0 +1,142 @@
+{
+  "posts": [
+    {
+      "post_id": "post_001",
+      "student_id": "Ananya Reddy (Vignan University)",
+      "content": "This is a really interesting topic. I found a great article that expands on the author's main point about quantum computing.",
+      "timestamp": "2025-09-18T10:00:00Z"
+    },
+    {
+      "post_id": "post_002",
+      "student_id": "Rahul Verma (Vignan University)",
+      "content": "I don't get it.",
+      "timestamp": "2025-09-18T10:05:00Z"
+    },
+    {
+      "post_id": "post_003",
+      "student_id": "Sneha Kulkarni (Vignan University)",
+      "content": "I agree with Ananya Reddy. The implications for cryptography are huge. Does anyone have thoughts on its impact on current encryption standards?",
+      "timestamp": "2025-09-18T10:15:00Z"
+    },
+    {
+      "post_id": "post_004",
+      "student_id": "Ananya Reddy (Vignan University)",
+      "content": "Great question, Sneha! I think it will render many current standards obsolete, which is why post-quantum cryptography is such a hot research area.",
+      "timestamp": "2025-09-18T10:20:00Z"
+    },
+    {
+      "post_id": "post_005",
+      "student_id": "Manoj Kumar (Vignan University)",
+      "content": "ok",
+      "timestamp": "2025-09-19T11:30:00Z"
+    },
+    {
+      "post_id": "post_006",
+      "student_id": "Sneha Kulkarni (Vignan University)",
+      "content": "That makes sense. The transition will be challenging for many industries.",
+      "timestamp": "2025-09-19T12:00:00Z"
+    },
+    {
+      "post_id": "post_007",
+      "student_id": "Ananya Reddy (Vignan University)",
+      "content": "Absolutely. It's a balance between security and implementation cost.",
+      "timestamp": "2025-09-19T12:05:00Z"
+    },
+    {
+      "post_id": "upload_csv_0",
+      "student_id": "Priya Sharma (Vignan University)",
+      "content": "This topic on machine learning ethics is crucial. I think the reading material overlooked the impact of biased training data on minority groups.",
+      "timestamp": null
+    },
+    {
+      "post_id": "upload_csv_1",
+      "student_id": "Karan Patel (Vignan University)",
+      "content": "I'm a bit lost on page 3.",
+      "timestamp": null
+    },
+    {
+      "post_id": "upload_csv_2",
+      "student_id": "Meera Nair (Vignan University)",
+      "content": "Great point @Priya Sharma! That reminds me of a case study I read about AI in hiring. I'll find the link and post it.",
+      "timestamp": null
+    },
+    {
+      "post_id": "upload_csv_3",
+      "student_id": "Priya Sharma (Vignan University)",
+      "content": "Thanks, I'd appreciate that. The potential for algorithmic discrimination is a serious concern that we should all be discussing.",
+      "timestamp": null
+    },
+    {
+      "post_id": "upload_csv_4",
+      "student_id": "Ravi Teja (Vignan University)",
+      "content": "I agree.",
+      "timestamp": null
+    },
+    {
+      "post_id": "upload_csv_5",
+      "student_id": "Meera Nair (Vignan University)",
+      "content": "Here's the article I mentioned: [link to article]. It really highlights the need for diverse development teams.",
+      "timestamp": null
+    },
+    {
+      "post_id": "upload_csv_6",
+      "student_id": "Fatima Khan (Vignan University)",
+      "content": "This is my first post. The discussion so far is very interesting!",
+      "timestamp": null
+    },
+    {
+      "post_id": "upload_csv_7",
+      "student_id": "Karan Patel (Vignan University)",
+      "content": "ok I get it now.",
+      "timestamp": null
+    },
+    {
+      "student_id": "Ananya Reddy (Vignan University)",
+      "content": "I found the lecture on blockchain fundamentals very engaging. The examples helped clarify the concept of smart contracts.",
+      "timestamp": "2025-09-10T09:15:00Z",
+      "post_id": "upload_csv_0"
+    },
+    {
+      "student_id": "Rahul Verma (Vignan University)",
+      "content": "Can someone explain the difference between proof-of-stake and proof-of-work again?",
+      "timestamp": "2025-09-10T09:18:00Z",
+      "post_id": "upload_csv_1"
+    },
+    {
+      "student_id": "Siddharth Rao (Vignan University)",
+      "content": "Great question, Rahul! Proof-of-work relies on computational effort, while proof-of-stake depends on the amount of cryptocurrency owned.",
+      "timestamp": "2025-09-10T09:20:00Z",
+      "post_id": "upload_csv_2"
+    },
+    {
+      "student_id": "Neha Singh (Vignan University)",
+      "content": "I liked how the professor linked blockchain to supply chain transparency. Very practical example!",
+      "timestamp": "2025-09-10T09:25:00Z",
+      "post_id": "upload_csv_3"
+    },
+    {
+      "student_id": "Arjun Mehta (Vignan University)",
+      "content": "The group activity on decentralized finance was fun. It made the concept easier to understand.",
+      "timestamp": "2025-09-10T09:30:00Z",
+      "post_id": "upload_csv_4"
+    },
+    {
+      "student_id": "Fatima Khan (Vignan University)",
+      "content": "I think a hands-on lab with a blockchain simulator would make it even more interesting.",
+      "timestamp": "2025-09-10T09:35:00Z",
+      "post_id": "upload_csv_5"
+    },
+    {
+      "student_id": "Meera Nair (Vignan University)",
+      "content": "Does anyone have the link to the blockchain whitepaper mentioned today?",
+      "timestamp": "2025-09-10T09:40:00Z",
+      "post_id": "upload_csv_6"
+    },
+    {
+      "student_id": "Ravi Teja (Vignan University)",
+      "content": "Yes, Meera! I'll upload the whitepaper to the class drive.",
+      "timestamp": "2025-09-10T09:42:00Z",
+      "post_id": "upload_csv_7"
+    }
+  ]
+}
